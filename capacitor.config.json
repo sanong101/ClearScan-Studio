@@ -1,0 +1,8 @@
+{
+  "appId": "com.clearscan.studio",
+  "appName": "ClearScan Studio",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

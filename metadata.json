@@ -1,0 +1,6 @@
+{
+  "name": "ClearScan Studio",
+  "description": "สแกนเอกสารความละเอียดสูง ปรับมุมมองอัตโนมัติ ฟิลเตอร์คมชัดระดับโปร และรวมไฟล์เป็น PDF คุณภาพสูง",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
